@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Emagrecimento Saudável - Seu Guia para uma Vida Melhor</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+        header {
+            background-color: #4CAF50;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+        nav {
+            background-color: #333;
+            padding: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+        }
+        section {
+            padding: 20px;
+            margin: 20px;
+            background-color: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        footer {
+            background-color: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+        .dicas {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-around;
+        }
+        .dica {
+            width: 30%;
+            margin: 10px;
+            padding: 10px;
+            background-color: #e8f5e8;
+            border-radius: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Emagrecimento Saudável</h1>
+        <p>Perca peso de forma natural e sustentável. Dicas, planos e motivação para você!</p>
+        <!-- Imagem de header gerada por IA -->
+        <img src="https://via.placeholder.com/800x300/4CAF50/FFFFFF?text=Emagrecimento+Saud%C3%A1vel" alt="Banner de Emagrecimento" />
+    </header>
+
+    <nav>
+        <a href="#home">Início</a>
+        <a href="#dicas">Dicas</a>
+        <a href="#plano">Plano de Exercícios</a>
+        <a href="#contato">Contato</a>
+    </nav>
+
+    <section id="home">
+        <h2>Bem-vindo ao Seu Caminho para o Emagrecimento</h2>
+        <p>Emagrecimento não é sobre dietas radicais, mas sobre hábitos saudáveis. Aqui, você encontra orientação para perder peso com saúde, energia e motivação. Lembre-se: consulte um profissional de saúde antes de começar qualquer plano.</p>
+        <!-- Imagem ilustrativa -->
+        <img src="https://via.placeholder.com/600x400/90EE90/FFFFFF?text=Pessoa+Exercitando" alt="Pessoa saudável exercitando" />
+    </section>
+
+    <section id="dicas">
+        <h2>Dicas para Emagrecer de Forma Saudável</h2>
+        <div class="dicas">
+            <div class="dica">
+                <h3>Alimentação Balanceada</h3>
+                <p>Coma mais vegetais, frutas e proteínas magras. Evite açúcares processados e beba pelo menos 2 litros de água por dia.</p>
+            </div>
+            <div class="dica">
+                <h3>Exercícios Regulares</h3>
+                <p>Faça 30 minutos de atividade física diária, como caminhada ou yoga. Comece devagar para evitar lesões.</p>
+            </div>
+            <div class="dica">
+                <h3>Sono e Estresse</h3>
+                <p>Durma 7-8 horas por noite. Pratique meditação para reduzir o estresse, que pode sabotar seu emagrecimento.</p>
+            </div>
+        </div>
+        <!-- Imagem de dicas -->
+        <img src="https://via.placeholder.com/600x300/98FB98/FFFFFF?text=Dicas+de+Emagrecimento" alt="Dicas visuais" />
+    </section>
+
+    <section id="plano">
+        <h2>Plano Semanal de Exercícios Iniciante</h2>
+        <ul>
+            <li><strong>Segunda: Caminhada 30 min</strong> - Foque em ritmo moderado.</li>
+            <li><strong>Terça: Alongamentos e yoga 20 min</strong> - Melhore a flexibilidade.</li>
+            <li><strong>Quarta: Descanso ou passeio leve</strong> - Recupere o corpo.</li>
+            <li><strong>Quinta: Corrida leve ou bicicleta 25 min</strong> - Aumente o cardio.</li>
+            <li><strong>Sexta: Treino de força em casa (flexões, agachamentos) 20 min</strong></li>
+            <li><strong>Sábado: Atividade divertida (dança ou natação) 30 min</strong></li>
+            <li><strong>Domingo: Descanso ativo</strong> - Caminhe na natureza.</li>
+        </ul>
+        <p><em>Adapte ao seu nível e consulte um médico.</em></p>
+        <!-- Imagem de plano -->
+        <img src="https://via.placeholder.com/600x400/228B22/FFFFFF?text=Plano+de+Exerc%C3%ADcios" alt="Plano de exercícios" />
+    </section>
+
+    <section id="contato">
+        <h2>Entre em Contato</h2>
+        <p>Precisa de mais ajuda? Envie um e-mail para: contato@emagrecimentosaudavel.com</p>
+        <p>Siga-nos nas redes sociais para dicas diárias!</p>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Emagrecimento Saudável. Todos os direitos reservados. | Desenvolvido com ❤️ por MARKY</p>
+    </footer>
+
+</body>
+</html>
